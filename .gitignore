@@ -1,0 +1,28 @@
+# Node / Playwright
+node_modules/
+test-results/
+playwright-report/
+playwright/.cache/
+*.log
+
+# Java / Maven / Appium
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+*.log
+appium.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Env / secrets — never commit these
+.env
+*.keystore
+local.properties
